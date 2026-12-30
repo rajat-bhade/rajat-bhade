@@ -13,55 +13,36 @@
 </a>
 
 <br />
-<br />
 
 <img src="./assets/label-01.svg" height="32" alt="01 / Featured Systems" />
-
-<br />
-<br />
 
 <a href="https://github.com/rajat-bhade/cyberinfo">
   <img src="./assets/card-cyberinfo.svg" width="100%" alt="CyberInfo / SOC platform" />
 </a>
 
-<br />
-
 <img src="./assets/flow-cyberinfo.svg" width="100%" alt="CyberInfo pipeline: Ingest, Correlate, Triage, Respond" />
 
-<br />
 <br />
 
 <a href="https://github.com/rajat-bhade/secure-api-gateway">
   <img src="./assets/card-gateway.svg" width="100%" alt="Secure API Gateway" />
 </a>
 
-<br />
-
 <img src="./assets/flow-gateway.svg" width="100%" alt="API Gateway flow: Request, Rate Limit, Verify JWT, Serve API" />
 
-<br />
 <br />
 
 <img src="./assets/label-02.svg" height="32" alt="02 / Core Stack" />
 
-<br />
-<br />
-
 <img src="./assets/stack.svg" width="100%" alt="Core Stack: Security & SOC, Core Stack, Data & Infra" />
 
-<br />
 <br />
 
 <img src="./assets/label-03.svg" height="32" alt="03 / More on GitHub" />
 
-<br />
-<br />
-
 <p align="center">
-  <a href="https://github.com/rajat-bhade/HTML-Web-Lab"><img src="./assets/card-weblab.svg" width="49%" alt="HTML-Web-Lab" /></a>
-  <a href="https://github.com/rajat-bhade/JavaProject"><img src="./assets/card-javaproj.svg" width="49%" alt="JavaProject" /></a>
+  <a href="https://github.com/rajat-bhade/HTML-Web-Lab"><img src="./assets/card-weblab.svg" width="49.5%" alt="HTML-Web-Lab" /></a>
+  <a href="https://github.com/rajat-bhade/JavaProject"><img src="./assets/card-javaproj.svg" width="49.5%" alt="JavaProject" /></a>
 </p>
-
-<br />
 
 <img src="./assets/footer.svg" width="100%" alt="rajat-bhade" />
