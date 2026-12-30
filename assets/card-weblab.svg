@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="412" height="96" viewBox="0 0 412 96" fill="none">
+  <rect x="1" y="1" width="410" height="94" rx="14" fill="#051717" stroke="#2df598" stroke-opacity="0.38" stroke-width="1.2"/>
+  <rect x="22" y="22" width="4.5" height="19" rx="2.25" fill="#2df598"/>
+  <text x="36" y="37" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,sans-serif" font-size="17" font-weight="700" fill="#2df598">HTML-Web-Lab</text>
+  <path d="M378 36L390 24M390 24H381M390 24V33" stroke="#2df598" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="22" y="67" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,sans-serif" font-size="13.5" fill="#c5dedc">Frontend web development lab experiments &amp; practicals.</text>
+</svg>

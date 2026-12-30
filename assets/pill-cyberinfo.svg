@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="142" height="36" viewBox="0 0 142 36" fill="none">
+  <rect x="0.75" y="0.75" width="140.5" height="34.5" rx="17.25" fill="#061e26" stroke="#29d4ff" stroke-opacity="0.65" stroke-width="1.2"/>
+  <circle cx="23" cy="18" r="3.5" fill="#29d4ff"/>
+  <text x="35" y="22.5" font-family="'JetBrains Mono','Fira Code',ui-monospace,Consolas,monospace" font-size="13" font-weight="600" fill="#daf6ff" letter-spacing="0.3">CyberInfo</text>
+</svg>

@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="112" viewBox="0 0 840 112" fill="none">
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#0e2c30" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="border" x1="0" y1="0" x2="840" y2="112" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#144446" stop-opacity="0.75"/>
+      <stop offset="50%" stop-color="#1a4f62" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#144446" stop-opacity="0.75"/>
+    </linearGradient>
+    <clipPath id="clip">
+      <rect x="1" y="1" width="838" height="110" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#clip)">
+    <rect width="840" height="112" fill="#030d10"/>
+    <rect width="840" height="112" fill="url(#grid)"/>
+
+    <!-- Connector 1 -->
+    <line x1="150" y1="56" x2="210" y2="56" stroke="#29d4ff" stroke-opacity="0.55" stroke-width="1.6"/>
+    <circle cx="150" cy="56" r="2.6" fill="#29d4ff">
+      <animate attributeName="cx" values="150;210" dur="1.8s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;1;0" dur="1.8s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="212" cy="56" r="10" fill="#2df598" fill-opacity="0.10" stroke="#2df598" stroke-opacity="0.65" stroke-width="1.4"/>
+    <circle cx="212" cy="56" r="3" fill="#2df598"/>
+
+    <!-- Connector 2 -->
+    <line x1="372" y1="56" x2="432" y2="56" stroke="#2df598" stroke-opacity="0.55" stroke-width="1.6"/>
+    <circle cx="372" cy="56" r="2.6" fill="#2df598">
+      <animate attributeName="cx" values="372;432" dur="1.8s" begin="0.6s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;1;0" dur="1.8s" begin="0.6s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="434" cy="56" r="10" fill="#29d4ff" fill-opacity="0.10" stroke="#29d4ff" stroke-opacity="0.65" stroke-width="1.4"/>
+    <circle cx="434" cy="56" r="3" fill="#29d4ff"/>
+
+    <!-- Connector 3 -->
+    <line x1="590" y1="56" x2="650" y2="56" stroke="#29d4ff" stroke-opacity="0.55" stroke-width="1.6"/>
+    <circle cx="590" cy="56" r="2.6" fill="#29d4ff">
+      <animate attributeName="cx" values="590;650" dur="1.8s" begin="1.2s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;1;0" dur="1.8s" begin="1.2s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="652" cy="56" r="10" fill="#2df598" fill-opacity="0.10" stroke="#2df598" stroke-opacity="0.65" stroke-width="1.4"/>
+    <circle cx="652" cy="56" r="3" fill="#2df598"/>
+
+    <!-- Stage 1 -->
+    <text x="32" y="50" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,sans-serif" font-size="21" font-weight="700" fill="#eefaf8">Request</text>
+    <text x="32" y="75" font-family="'JetBrains Mono','Fira Code',ui-monospace,Consolas,monospace" font-size="13" font-weight="500" fill="#29d4ff">HTTP + Bearer</text>
+
+    <!-- Stage 2 -->
+    <text x="242" y="50" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,sans-serif" font-size="21" font-weight="700" fill="#eefaf8">Rate Limit</text>
+    <text x="242" y="75" font-family="'JetBrains Mono','Fira Code',ui-monospace,Consolas,monospace" font-size="13" font-weight="500" fill="#2df598">Bucket4j / IP</text>
+
+    <!-- Stage 3 -->
+    <text x="464" y="50" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,sans-serif" font-size="21" font-weight="700" fill="#eefaf8">Verify JWT</text>
+    <text x="464" y="75" font-family="'JetBrains Mono','Fira Code',ui-monospace,Consolas,monospace" font-size="13" font-weight="500" fill="#29d4ff">RBAC Roles</text>
+
+    <!-- Stage 4 -->
+    <text x="682" y="50" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,sans-serif" font-size="21" font-weight="700" fill="#eefaf8">Serve API</text>
+    <text x="682" y="75" font-family="'JetBrains Mono','Fira Code',ui-monospace,Consolas,monospace" font-size="13" font-weight="500" fill="#2df598">Spring + DB</text>
+  </g>
+
+  <rect x="1" y="1" width="838" height="110" rx="14" stroke="url(#border)" stroke-width="1.2"/>
+</svg>
