@@ -8,9 +8,13 @@
   <a href="https://github.com/rajat-bhade?tab=repositories"><img src="./assets/pill-repos.svg" height="34" alt="All Repos" /></a>
 </p>
 
+<img src="./assets/terminal.svg" width="100%" alt="rajat@ghrcem terminal banner" />
+
 <a href="https://github.com/rajat-bhade">
-  <img src="./assets/hero.svg" width="100%" alt="Rajat Bhade — Cybersecurity & Backend Engineering" />
+  <img src="./assets/hero.svg" width="100%" alt="Rajat Bhade — SOC Analyst, Blue Team & Java Backend" />
 </a>
+
+<img src="./assets/stats.svg" width="100%" alt="GitHub Snapshot: 5 Public Repos, 2 Featured Systems, Java & TS, CI Passing" />
 
 <br />
 
@@ -38,7 +42,13 @@
 
 <br />
 
-<img src="./assets/label-03.svg" height="32" alt="03 / More on GitHub" />
+<img src="./assets/label-03.svg" height="32" alt="03 / Education & Focus" />
+
+<img src="./assets/education.svg" width="100%" alt="G H Raisoni College of Engineering and Management — SOC Analyst, Blue Team, Java Backend" />
+
+<br />
+
+<img src="./assets/label-04.svg" height="32" alt="04 / More on GitHub" />
 
 <p align="center">
   <a href="https://github.com/rajat-bhade/HTML-Web-Lab"><img src="./assets/card-weblab.svg" width="49.5%" alt="HTML-Web-Lab" /></a>
